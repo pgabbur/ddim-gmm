@@ -166,7 +166,7 @@ A test script is provided (`test_generation.py`). To use it:
 ## License
 
 Apache License 2.0 (inherited from HuggingFace Diffusers) for the base scheduler code.
-DDIM-GMM modifications are licensed under the MIT License. See LICENSE file for details.
+DDIM-GMM modifications are licensed under the MIT License. See [LICENSE](../LICENSE) for details.
 
 ## Citation
 
