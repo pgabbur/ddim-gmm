@@ -142,14 +142,14 @@ image.save("astronaut.png")
 ### Key Differences from Standard DDIM
 
 1. **GMM Component Sampling**: At each timestep, a mixture component is sampled from the categorical distribution
-2. **Mean Offset**: Sampled component's mean offset is added to the prediction direction (line 556)
-3. **Covariance Offset**: Variance is reduced by the GMM covariance offset (lines 563-574)
+2. **Mean Offset**: Sampled component's mean offset is added to the prediction direction (line 560)
+3. **Covariance Offset**: Variance is reduced by the GMM covariance offset (lines 567-578)
 
 ### Code Locations
 
-- **GMM Class**: Lines 34-69
-- **set_gmm_params()**: Lines 647-648
-- **GMM Integration in step()**: Lines 437-494 (sampling), 555-574 (application)
+- **GMM Class**: Lines 38-74
+- **set_gmm_params()**: Lines 652-653
+- **GMM Integration in step()**: Lines 441-498 (sampling), 559-578 (application)
 
 ## Testing
 
@@ -157,11 +157,6 @@ A test script is provided (`test_generation.py`). To use it:
 
 1. Update imports to match your diffusers installation path
 2. Run: `python test_generation.py`
-
-**Note**: The test script needs to be modified to uncomment line 28:
-```python
-scheduler.set_gmm_params(gmm_params=gmm_params)  # IMPORTANT: Uncomment this!
-```
 
 ## Compatibility
 
