@@ -1,0 +1,43 @@
+Acknowledgements
+Portions of this DDIM-GMM software may utilize the following copyrighted
+material, the use of which is hereby acknowledged.
+
+_____________________
+
+Robin Rombach and Patrick Esser and contributors (Stable Diffusion)
+    Copyright (c) 2022 Robin Rombach and Patrick Esser and contributors
+
+    Licensed under the CreativeML Open RAIL-M License.
+
+    This License contains terms and conditions that govern the use, reproduction,
+    distribution and modification of the Software as defined below.
+
+    "License" means the terms and conditions for use, reproduction, distribution
+    and modification of the Software as defined in this document.
+    "Software" or "Model" refers to the checkpoints, trained model weights and
+    other artifacts associated with the model.
+    "Use" is defined as accessing, downloading, through any and all means.
+
+    Full license text available at:
+    https://github.com/CompVis/stable-diffusion/blob/main/LICENSE
+
+    This project incorporates code adapted from the Stable Diffusion project,
+    including diffusion utilities and sampling algorithms.
+
+Stanford University Team and The HuggingFace Team (HuggingFace Diffusers)
+    Copyright 2023 Stanford University Team and The HuggingFace Team. All rights reserved.
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+
+    This project incorporates code from the HuggingFace Diffusers library,
+    specifically the DDIM scheduler implementation.
