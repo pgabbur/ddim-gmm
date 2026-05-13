@@ -142,14 +142,8 @@ image.save("astronaut.png")
 ### Key Differences from Standard DDIM
 
 1. **GMM Component Sampling**: At each timestep, a mixture component is sampled from the categorical distribution
-2. **Mean Offset**: Sampled component's mean offset is added to the prediction direction (line 560)
-3. **Covariance Offset**: Variance is reduced by the GMM covariance offset (lines 567-578)
-
-### Code Locations
-
-- **GMM Class**: Lines 38-74
-- **set_gmm_params()**: Lines 652-653
-- **GMM Integration in step()**: Lines 441-498 (sampling), 559-578 (application)
+2. **Mean Offset**: Sampled component's mean offset is added to the prediction direction
+3. **Covariance Offset**: Variance is reduced by the GMM covariance offset
 
 ## Testing
 
