@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "DDIM-GMM: Improved DDIM Sampling with Moment Matching Gaussian Mixtures"
+type: software
+authors:
+  - family-names: "Gabbur"
+    given-names: "Prasad"
+repository-code: "https://github.com/pgabbur/ddim-gmm"
+url: "https://openreview.net/forum?id=CdSPjfmrQN"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Improved DDIM Sampling with Moment Matching Gaussian Mixtures"
+  authors:
+    - family-names: "Gabbur"
+      given-names: "Prasad"
+  journal: "Transactions on Machine Learning Research"
+  year: 2026
+  url: "https://openreview.net/forum?id=CdSPjfmrQN"

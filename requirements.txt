@@ -1,0 +1,8 @@
+# Core (Stable Diffusion / latent diffusion implementation)
+torch
+numpy
+tqdm
+pillow
+
+# Diffusers implementation (ddim_gmm_diffusers/) — README states tested with diffusers >= 0.21.0
+diffusers>=0.21.0
